@@ -1,5 +1,16 @@
 {
   "enabledPlugins": {
-    "mattpocock-skills@claude-plugins-official": true
+    "mattpocock-skills@claude-plugins-official": true,
+    "frontend-design@claude-plugins-official": true,
+    "vercel-web-design-guidelines@home-repo": true,
+    "vercel-react-best-practices@home-repo": true
+  },
+  "extraKnownMarketplaces": {
+    "home-repo": {
+      "source": {
+        "source": "github",
+        "repo": "MaxHallemeesch/home-repo"
+      }
+    }
   }
 }

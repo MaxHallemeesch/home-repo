@@ -1,0 +1,37 @@
+{
+  "name": "home-repo",
+  "description": "Third-party skills Max uses across his maintained projects, pinned to an upstream commit.",
+  "owner": { "name": "Max Hallemeesch" },
+  "plugins": [
+    {
+      "name": "vercel-web-design-guidelines",
+      "description": "Vercel's Web Interface Guidelines as a review skill: accessibility, focus, forms, motion, layout and content rules, reported as file:line findings.",
+      "author": { "name": "Vercel" },
+      "category": "development",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/vercel-labs/agent-skills.git",
+        "path": "skills",
+        "ref": "main",
+        "sha": "5a37a6329fbad3666c3207392a6a7c0110e92efb"
+      },
+      "skills": ["./web-design-guidelines"],
+      "homepage": "https://vercel.com/design/guidelines"
+    },
+    {
+      "name": "vercel-react-best-practices",
+      "description": "Vercel Engineering's React and Next.js performance rules (waterfalls, bundle size, re-renders, server components), ranked by impact.",
+      "author": { "name": "Vercel" },
+      "category": "development",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/vercel-labs/agent-skills.git",
+        "path": "skills",
+        "ref": "main",
+        "sha": "5a37a6329fbad3666c3207392a6a7c0110e92efb"
+      },
+      "skills": ["./react-best-practices"],
+      "homepage": "https://github.com/vercel-labs/agent-skills"
+    }
+  ]
+}
